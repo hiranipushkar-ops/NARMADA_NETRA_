@@ -626,7 +626,6 @@
           <h1 data-i18n="ai_page_title">Maa Rewa — Your River Mother AI</h1>
           <p data-i18n="ai_page_sub">Ask Maa Rewa gently about river pollution, sewage effects, water quality, or how you can care for the Narmada.</p>
         </div>
-        <button class="btn btn-secondary" id="openAiSettingsBtn">⚙️ Gemini API Settings</button>
       </div>
 
       <div class="chat-layout">
@@ -660,11 +659,6 @@
           <ul class="topic-list" id="aiTopicList">
             <!-- Populated by assistant.js from assistant.json -->
           </ul>
-          <div class="tip-box">
-            <strong>💡 Class 12 Viva Tip:</strong>
-            <p>Maa Rewa's persona, bilingual greeting, and rotating prompt categories are loaded from <code>js/assistant.json</code>. You can run offline anytime or connect your own Gemini API key in Settings.</p>
-            <p>Maa Rewa's persona, bilingual greeting, and rotating prompt categories are loaded from <code>js/assistant.json</code> and powered by live <strong>Gemini 2.5 Flash</strong> with automatic offline fallback.</p>
-          </div>
         </aside>
       </div>
     </section>
@@ -795,25 +789,6 @@
           <button type="submit" class="btn btn-dark">Login as Admin</button>
         </div>
       </form>
-    </div>
-  </div>
-
-  <!-- Gemini API Settings Modal -->
-  <div id="aiSettingsModal" class="modal hidden" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h3>⚙️ Gemini API Configuration</h3>
-        <button class="close-btn" id="closeAiModal">✕</button>
-      </div>
-      <p class="muted">Optional: Enter a Google Gemini API key to power live AI responses. Leave blank to use the built-in Narmada Conservation Knowledge Engine.</p>
-      <div class="form-group">
-        <label for="geminiApiKeyInput">Gemini API Key</label>
-        <input type="password" id="geminiApiKeyInput" placeholder="AIza..." />
-      </div>
-      <div class="modal-actions">
-        <button class="btn btn-secondary" id="clearGeminiKeyBtn">Use Offline Mode</button>
-        <button class="btn btn-primary" id="saveGeminiKeyBtn">Save Key</button>
-      </div>
     </div>
   </div>
 
